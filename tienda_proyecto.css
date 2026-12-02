@@ -1,0 +1,398 @@
+/* Proyecto de tienda
+    José Reche Rodríguez
+    22-10-26
+*/    
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: whitesmoke;
+    color: black;
+    cursor: url('https://cdn.cursors-4u.net/previews/arrow-69a49223-50.webp') 23 23, auto !important;
+    font-family: Amarante;
+}
+
+h1, h2, h3 {
+ font-family: Creepster;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    h1{
+        font-size: xx-large;
+        text-shadow: 3px 3px 9px white;
+    }
+    p{
+        margin: 2rem;
+        animation: aparecer 2s ease;
+    }
+}
+/*El wrap es lo que hace que cada a del nav se ponga como en bloque cuando se quede la pantalla más pequeña*/
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    animation: aparecer 2s ease;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 1rem;
+    cursor: url('https://cdn.cursors-4u.net/previews/mac-os-x-alternate-select-9c8fb33d-32.webp') 47 37, auto !important;
+}
+
+nav a:hover {
+    background-color: white;
+    color: black;
+}
+
+.videocabeza {
+    height: 800px;
+    overflow: hidden;
+    background-color: black;
+    animation: aparecer 1.5s ease;
+}
+
+.videocabeza video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.presentacion {
+    background-color: white;
+    text-align: center;
+    padding: 4rem;
+    h2{
+        text-shadow: 3px 3px 15px black;
+    }
+}
+
+.presentacion p {
+    margin-top: 2rem;
+}
+
+.dvpresentacion{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    img{
+        width: 10%;
+    }
+}
+
+.ropa {
+    padding: 3rem;
+    background-image: radial-gradient(gray, white);
+}
+
+.ropa h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    text-shadow: 3px 3px 10px black;
+}
+
+.cajas {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 2rem;
+}
+
+article {
+    background-color: white;
+    text-align: center;
+    padding-bottom: 1rem;
+    box-shadow: 20px 20px 10px black;
+    cursor: url('https://cdn.cursors-4u.net/previews/nightlight-red-nightlight-arrow-red-af232080-50.webp') 23 23, auto !important;
+}
+
+article:hover {
+    transform: translateY(-5px);
+}
+
+article img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+article h3, article p {
+    margin: 1rem;
+}
+
+.lista {
+    background-image: url(./fotofondo.jpg);
+    height: 500px;
+    padding: 3rem;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+
+.lista{
+    h2{
+        margin-top: 5rem;
+    }
+}
+
+.lista ul, .lista ol {
+    margin: 15px 3rem;
+}
+
+.tabla {
+    background-color: white;
+    padding: 3rem;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2rem;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 12px;
+}
+
+th {
+    background-color: black;
+    color: white;
+}
+
+
+tr:hover {
+    background-color: lightgray;
+}
+
+.galeria {
+    padding: 3rem;
+    text-align: center;
+}
+
+.galeria h2 {
+    margin-bottom: 3rem;
+}
+
+.galeriacongrid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+}
+
+.galeriacongrid img {
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.galeriacongrid img:hover {
+    transform: scale(1.1);
+    -webkit-filter: grayscale(100%); /* How to */
+    filter: grayscale(100%);
+    cursor: url('https://cdn.cursors-4u.net/previews/oxygen-chrome-crosshair-34b43de3-32.webp') 39 39, auto !important;
+}
+
+.audio, .svideos {
+    padding: 3rem;
+    text-align: center;
+    background-color: white;
+}
+
+.audio h2, .svideos h2 {
+    margin-bottom: 3rem;
+}
+
+.videos {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 15px;
+}
+
+.videos video {
+    width: 100%;
+}
+
+.sobrenosotros {
+    padding: 3rem;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    background: radial-gradient(whitesmoke, grey);
+}
+
+.sobrenosotros h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.columnas {
+    column-count: 2;
+    column-gap: 3rem;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.formulario {
+    padding: 3rem 10%;
+    background-color: whitesmoke;
+    h2{
+        text-align: center;
+    }
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 20px auto;
+    label{
+        margin-bottom: 2px;
+    }
+}
+
+input, textarea {
+    padding: 10px;
+    margin: 8px 0;
+}
+
+/*El focus lo que hace es como "resaltar lo que has seleccionado"*/
+input:focus, textarea:focus {
+    border: 2px solid black;
+}
+
+input[type="submit"], input[type="reset"] {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.maps {
+    padding: 3rem;
+    text-align: center;
+}
+
+.maps iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    margin-top: 2rem;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+footer p {
+    margin: 15px;
+}
+
+footer a {
+    color: white;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes revelarScroll{
+    from{
+        opacity: 0;
+        transform: translate(80px,80px) scale(0.5);
+    }
+    to{
+        opacity: 1;
+        transform: translate(0,0) scale(1);
+    }
+}
+
+article, section{
+    animation: revelarScroll linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 100%;
+}
+
+@media screen and (width < 900px) {
+
+    .cajas {
+        grid-template-columns: auto auto;
+    }
+
+    .grid-galeria {
+        grid-template-columns: auto auto;
+    }
+
+    .rejilla-videos {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (width < 600px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    .cajas {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-galeria {
+        grid-template-columns: auto auto;
+    }
+
+    .columnas {
+        column-count: 1;
+    }
+
+    .banner {
+        height: 250px;
+    }
+
+    .tallas {
+        padding: 20px 5%;
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 6px;
+        font-size: 12px;
+    }
+
+}
+
+.creepster-regular {
+  font-family: "Creepster", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.amarante-regular {
+  font-family: "Amarante", serif;
+  font-weight: 400;
+  font-style: normal;
+}
